@@ -1,0 +1,143 @@
+.movies-page{
+    min-height:100vh;
+    background:#00081d;
+    color:white;
+    padding:40px;
+}
+
+.movies-title{
+    text-align:center;
+    font-size:42px;
+    color:#148A08;
+    margin-bottom:40px;
+}
+
+.movies-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:25px;
+}
+
+.movie-card{
+    background:#1d1d1d;
+    border-radius:15px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.movie-card:hover{
+    transform:translateY(-8px) scale(1.03);
+}
+
+.movie-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.movie-info{
+    padding:15px;
+}
+
+.movie-info h3{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.movie-info p{
+    color:#bdbdbd;
+}
+
+.details-btn{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    background:#148A08;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.details-btn:hover{
+    background:#0f6d06;
+}
+
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    width:850px;
+    max-width:95%;
+    background:#fff;
+    color:#000;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.modal-header{
+    background:#148A08;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.close-btn{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.modal-body{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.modal-body img{
+    width:260px;
+    border-radius:10px;
+}
+
+.movie-details{
+    flex:1;
+}
+
+.movie-details p{
+    margin-bottom:12px;
+    line-height:1.6;
+}
+
+@media(max-width:768px){
+
+.movies-page{
+padding:20px;
+}
+
+.movies-grid{
+grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+}
+
+.modal-body{
+flex-direction:column;
+}
+
+.modal-body img{
+width:100%;
+}
+
+}

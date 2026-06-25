@@ -1,0 +1,180 @@
+/* ===========================
+   WEATHER WIDGET
+=========================== */
+
+.weather-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.weather-city{
+    font-size:22px;
+    font-weight:700;
+    color:#148A08;
+}
+
+.weather-temp{
+    font-size:42px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.weather-info{
+    display:flex;
+    justify-content:space-around;
+    margin-top:20px;
+}
+
+.weather-item{
+    text-align:center;
+}
+
+.weather-item h4{
+    font-size:14px;
+    color:#666;
+}
+
+.weather-item p{
+    font-size:18px;
+    font-weight:600;
+}
+
+/* ===========================
+   NEWS WIDGET
+=========================== */
+
+.news-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.news-image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.news-content{
+    padding:20px;
+}
+
+.news-title{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.news-description{
+    color:#666;
+    line-height:1.6;
+}
+
+.news-date{
+    margin-top:15px;
+    color:#999;
+    font-size:13px;
+}
+
+/* ===========================
+   TIMER WIDGET
+=========================== */
+
+.timer-card{
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.timer-display{
+    font-size:42px;
+    font-weight:700;
+    margin:20px 0;
+    color:#148A08;
+}
+
+.timer-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.timer-buttons button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#148A08;
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.timer-buttons button:hover{
+    background:#0d6906;
+}
+
+/* ===========================
+   NOTES WIDGET
+=========================== */
+
+.notes-card{
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.notes-card textarea{
+    width:100%;
+    height:220px;
+    border:none;
+    outline:none;
+    resize:none;
+    background:#f4f4f4;
+    border-radius:12px;
+    padding:15px;
+    font-size:16px;
+}
+
+/* ===========================
+   COMMON CARD TITLE
+=========================== */
+
+.widget-title{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:15px;
+    color:#222;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.weather-info{
+    flex-direction:column;
+    gap:15px;
+}
+
+.timer-display{
+    font-size:32px;
+}
+
+.news-image{
+    height:180px;
+}
+
+.notes-card textarea{
+    height:180px;
+}
+
+}

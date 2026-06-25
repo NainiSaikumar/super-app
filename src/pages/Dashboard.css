@@ -1,0 +1,157 @@
+.dashboard-container{
+    min-height:100vh;
+    background:#00081d;
+    display:grid;
+    grid-template-columns:1.3fr 1fr 1fr;
+    grid-template-rows:auto auto;
+    gap:20px;
+    padding:30px;
+}
+
+.profile-card{
+    background:#5CDB95;
+    border-radius:20px;
+    padding:25px;
+    color:#000;
+    display:flex;
+    flex-direction:column;
+}
+
+.profile-card h2{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.profile-card p{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.chips{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:20px;
+}
+
+.chips span{
+    background:#148A08;
+    color:#fff;
+    padding:8px 15px;
+    border-radius:25px;
+    font-size:14px;
+}
+
+.card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#222;
+}
+
+.movie-btn{
+    margin-top:auto;
+    background:#148A08;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:14px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.movie-btn:hover{
+    background:#0f6d06;
+}
+
+textarea{
+    width:100%;
+    height:180px;
+    border:none;
+    resize:none;
+    outline:none;
+    padding:15px;
+    border-radius:12px;
+    background:#f2f2f2;
+    font-size:15px;
+}
+
+.timer-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.timer-buttons button{
+    flex:1;
+    background:#148A08;
+    color:#fff;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.timer-buttons button:hover{
+    background:#0d6906;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.weather-temp{
+    font-size:35px;
+    font-weight:bold;
+    color:#148A08;
+}
+
+.news-title{
+    font-size:18px;
+    font-weight:600;
+    margin:10px 0;
+}
+
+.news-description{
+    font-size:14px;
+    color:#555;
+}
+
+@media(max-width:1200px){
+
+.dashboard-container{
+    grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard-container{
+    grid-template-columns:1fr;
+    padding:15px;
+}
+
+.profile-card{
+    order:1;
+}
+
+.card{
+    order:2;
+}
+
+.movie-btn{
+    width:100%;
+}
+
+}

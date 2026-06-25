@@ -1,0 +1,157 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#00081d;
+    color:white;
+    overflow-x:hidden;
+}
+
+#root{
+    width:100%;
+    min-height:100vh;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+    outline:none;
+    transition:.3s;
+}
+
+input,
+textarea{
+    outline:none;
+    border:none;
+    font-family:'Poppins',sans-serif;
+}
+
+.card{
+    background:white;
+    color:black;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.loading{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-size:25px;
+    font-weight:bold;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#148A08;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+.section-title{
+    font-size:35px;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+.flex{
+    display:flex;
+}
+
+.grid{
+    display:grid;
+}
+
+.center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.text-center{
+    text-align:center;
+}
+
+.mt-20{
+    margin-top:20px;
+}
+
+.mt-30{
+    margin-top:30px;
+}
+
+.mt-40{
+    margin-top:40px;
+}
+
+.mb-20{
+    margin-bottom:20px;
+}
+
+.mb-30{
+    margin-bottom:30px;
+}
+
+.green-btn{
+    background:#148A08;
+    color:white;
+    padding:14px 30px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+}
+
+.green-btn:hover{
+    background:#0f6e06;
+}
+
+@media(max-width:1024px){
+
+    .section-title{
+        font-size:28px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-title{
+        font-size:22px;
+    }
+
+}

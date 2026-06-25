@@ -1,0 +1,84 @@
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.modal-content{
+    width:850px;
+    max-width:95%;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    animation:popup .3s ease;
+}
+
+@keyframes popup{
+
+from{
+transform:scale(.8);
+opacity:0;
+}
+
+to{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+.modal-header{
+    background:#148A08;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.close-btn{
+    background:white;
+    color:#148A08;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.modal-body{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.modal-body img{
+    width:280px;
+    border-radius:15px;
+}
+
+.movie-details{
+    flex:1;
+}
+
+.movie-details p{
+    margin-bottom:12px;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+.modal-body{
+flex-direction:column;
+}
+
+.modal-body img{
+width:100%;
+}
+
+}
